@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+submission/
+# Legacy local deliverables, kept outside the public repository
+docs/final_report.*
+docs/technical_report.md
+results/report-preview.png
+
+/results/demo.csv

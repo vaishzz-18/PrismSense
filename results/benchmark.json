@@ -1,0 +1,29 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+    "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel"
+  },
+  "protocol": "One warm-up per mode; decode and analysis included; synthetic images only. No wearable measurements.",
+  "baseline": {
+    "count": 40,
+    "first_warmup_seconds": 0.08150569998542778,
+    "mean": 0.014406759999110364,
+    "median": 0.014613349994760938,
+    "p95": 0.017302699998253956,
+    "minimum": 0.002600100007839501,
+    "maximum": 0.019643500010715798,
+    "images_per_second": 69.4118594369415
+  },
+  "hybrid": {
+    "count": 40,
+    "first_warmup_seconds": 0.01846089999889955,
+    "mean": 0.02272781999708968,
+    "median": 0.021914400000241585,
+    "p95": 0.030982900003436953,
+    "minimum": 0.0036017999809700996,
+    "maximum": 0.034178600006271154,
+    "images_per_second": 43.99894051114673
+  },
+  "peak_working_set_bytes": 45449216
+}

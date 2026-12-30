@@ -1,0 +1,11 @@
+image,expected_response,actual_response,observed_issues,time_taken_seconds,primary_match
+synthetic/00_red.png,Mostly red,The image appears mostly red.,,0.170616,True
+synthetic/04_orange.png,Mostly orange,The image appears mostly orange.,,0.042416,True
+synthetic/08_brown.png,Mostly brown,The image appears mostly brown.,,0.039341,True
+synthetic/13_yellow.png,Mostly yellow with grey,The main area is mostly yellow with some grey.,,0.043717,True
+synthetic/17_white.png,Mostly white with red,The main area is mostly white with some red.,,0.046655,True
+synthetic/22_blue.png,Mostly blue,The image appears mostly blue.,,0.068802,True
+synthetic/26_grey.png,Mostly grey,The image appears mostly grey.,,0.079707,True
+synthetic/31_green.png,Mostly green,The main area appears mostly green.,,0.063192,True
+synthetic/35_purple.png,Mostly purple,The image is blurry. Please try again.,primary mismatch,0.007426,False
+synthetic/39_pink.png,Mostly pink,The main area appears mostly pink.,,0.059620,True

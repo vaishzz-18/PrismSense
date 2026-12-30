@@ -1,0 +1,10 @@
+test_same_pipeline (test_demo.DemoTests.test_same_pipeline) ... ok
+Processed 4 images into [temporary test directory]
+test_batch (test_prism.TestPrism.test_batch) ... ok
+test_dark_bright (test_prism.TestPrism.test_dark_bright) ... ok
+test_palette (test_prism.TestPrism.test_palette) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.187s
+
+OK

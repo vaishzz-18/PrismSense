@@ -1,0 +1,41 @@
+image,response,time_taken_seconds
+00_red.png,The image appears mostly red.,0.163753
+01_green.png,The image appears mostly green.,0.037452
+02_blue.png,The image appears mostly blue.,0.026983
+03_yellow.png,The image appears mostly yellow.,0.020824
+04_orange.png,The image appears mostly orange.,0.019018
+05_purple.png,The image appears mostly purple.,0.023434
+06_grey.png,The image appears mostly grey.,0.020872
+07_white.png,The image appears mostly white.,0.026950
+08_brown.png,The image appears mostly brown.,0.024600
+09_pink.png,The image appears mostly pink.,0.023771
+10_red.png,The main area is mostly red with some yellow.,0.026227
+11_green.png,The main area is mostly green with some orange.,0.023921
+12_blue.png,The image is mostly blue with some purple.,0.020493
+13_yellow.png,The main area is mostly yellow with some grey.,0.022673
+14_orange.png,The main area is mostly orange with some white.,0.028634
+15_purple.png,The main area is mostly purple with some brown.,0.029006
+16_grey.png,The image is mostly grey with some pink.,0.024069
+17_white.png,The main area is mostly white with some red.,0.022827
+18_brown.png,The main area is mostly brown with some green.,0.029998
+19_pink.png,The main area is mostly pink with some blue.,0.023422
+20_red.png,The image appears mostly red.,0.040273
+21_green.png,The image appears mostly green.,0.032808
+22_blue.png,The image appears mostly blue.,0.030557
+23_yellow.png,The image appears mostly yellow.,0.034269
+24_orange.png,The image appears mostly orange.,0.032168
+25_purple.png,The image appears mostly purple.,0.034220
+26_grey.png,The image appears mostly grey.,0.031451
+27_white.png,The image is mostly white with some grey.,0.028006
+28_brown.png,The image appears mostly brown.,0.029883
+29_pink.png,The image appears mostly pink.,0.032390
+30_red.png,The main area appears mostly red.,0.024931
+31_green.png,The main area appears mostly green.,0.032306
+32_blue.png,The main area appears mostly blue.,0.029096
+33_yellow.png,The main area appears mostly yellow.,0.034503
+34_orange.png,The main area appears mostly orange.,0.028284
+35_purple.png,The image is blurry. Please try again.,0.003355
+36_grey.png,The image is mostly black with some grey.,0.030038
+37_white.png,The main area appears mostly white.,0.024324
+38_brown.png,The main area appears mostly brown.,0.021096
+39_pink.png,The main area appears mostly pink.,0.022383

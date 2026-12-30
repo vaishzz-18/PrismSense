@@ -1,0 +1,41 @@
+filename,source_url,creator,license,category,dominant,secondary,expected_response,lighting,difficulty,verification,split,kind
+synthetic/00_red.png,,Procedural generator,Project generated,solid,red,,Mostly red,normal,easy,generated values,heldout,synthetic
+synthetic/01_green.png,,Procedural generator,Project generated,solid,green,,Mostly green,normal,easy,generated values,development,synthetic
+synthetic/02_blue.png,,Procedural generator,Project generated,solid,blue,,Mostly blue,normal,easy,generated values,development,synthetic
+synthetic/03_yellow.png,,Procedural generator,Project generated,solid,yellow,,Mostly yellow,normal,easy,generated values,development,synthetic
+synthetic/04_orange.png,,Procedural generator,Project generated,solid,orange,,Mostly orange,normal,easy,generated values,heldout,synthetic
+synthetic/05_purple.png,,Procedural generator,Project generated,solid,purple,,Mostly purple,normal,easy,generated values,development,synthetic
+synthetic/06_grey.png,,Procedural generator,Project generated,solid,grey,,Mostly grey,normal,easy,generated values,development,synthetic
+synthetic/07_white.png,,Procedural generator,Project generated,solid,white,,Mostly white,normal,easy,generated values,development,synthetic
+synthetic/08_brown.png,,Procedural generator,Project generated,solid,brown,,Mostly brown,normal,easy,generated values,heldout,synthetic
+synthetic/09_pink.png,,Procedural generator,Project generated,solid,pink,,Mostly pink,normal,easy,generated values,development,synthetic
+synthetic/10_red.png,,Procedural generator,Project generated,two colours,red,yellow,Mostly red with yellow,normal,easy,generated values,development,synthetic
+synthetic/11_green.png,,Procedural generator,Project generated,two colours,green,orange,Mostly green with orange,normal,easy,generated values,development,synthetic
+synthetic/12_blue.png,,Procedural generator,Project generated,two colours,blue,purple,Mostly blue with purple,normal,easy,generated values,development,synthetic
+synthetic/13_yellow.png,,Procedural generator,Project generated,two colours,yellow,grey,Mostly yellow with grey,normal,easy,generated values,heldout,synthetic
+synthetic/14_orange.png,,Procedural generator,Project generated,two colours,orange,white,Mostly orange with white,normal,easy,generated values,development,synthetic
+synthetic/15_purple.png,,Procedural generator,Project generated,two colours,purple,brown,Mostly purple with brown,normal,easy,generated values,development,synthetic
+synthetic/16_grey.png,,Procedural generator,Project generated,two colours,grey,pink,Mostly grey with pink,normal,easy,generated values,development,synthetic
+synthetic/17_white.png,,Procedural generator,Project generated,two colours,white,red,Mostly white with red,normal,easy,generated values,heldout,synthetic
+synthetic/18_brown.png,,Procedural generator,Project generated,two colours,brown,green,Mostly brown with green,normal,easy,generated values,development,synthetic
+synthetic/19_pink.png,,Procedural generator,Project generated,two colours,pink,blue,Mostly pink with blue,normal,easy,generated values,development,synthetic
+synthetic/20_red.png,,Procedural generator,Project generated,gradient noise,red,,Mostly red,gradient,medium,generated values,development,synthetic
+synthetic/21_green.png,,Procedural generator,Project generated,gradient noise,green,,Mostly green,gradient,medium,generated values,development,synthetic
+synthetic/22_blue.png,,Procedural generator,Project generated,gradient noise,blue,,Mostly blue,gradient,medium,generated values,heldout,synthetic
+synthetic/23_yellow.png,,Procedural generator,Project generated,gradient noise,yellow,,Mostly yellow,gradient,medium,generated values,development,synthetic
+synthetic/24_orange.png,,Procedural generator,Project generated,gradient noise,orange,,Mostly orange,gradient,medium,generated values,development,synthetic
+synthetic/25_purple.png,,Procedural generator,Project generated,gradient noise,purple,,Mostly purple,gradient,medium,generated values,development,synthetic
+synthetic/26_grey.png,,Procedural generator,Project generated,gradient noise,grey,,Mostly grey,gradient,medium,generated values,heldout,synthetic
+synthetic/27_white.png,,Procedural generator,Project generated,gradient noise,white,,Mostly white,gradient,medium,generated values,development,synthetic
+synthetic/28_brown.png,,Procedural generator,Project generated,gradient noise,brown,,Mostly brown,gradient,medium,generated values,development,synthetic
+synthetic/29_pink.png,,Procedural generator,Project generated,gradient noise,pink,,Mostly pink,gradient,medium,generated values,development,synthetic
+synthetic/30_red.png,,Procedural generator,Project generated,background interference,red,,Mostly red,normal,medium,generated values,development,synthetic
+synthetic/31_green.png,,Procedural generator,Project generated,background interference,green,,Mostly green,normal,medium,generated values,heldout,synthetic
+synthetic/32_blue.png,,Procedural generator,Project generated,background interference,blue,,Mostly blue,normal,medium,generated values,development,synthetic
+synthetic/33_yellow.png,,Procedural generator,Project generated,background interference,yellow,,Mostly yellow,normal,medium,generated values,development,synthetic
+synthetic/34_orange.png,,Procedural generator,Project generated,background interference,orange,,Mostly orange,normal,medium,generated values,development,synthetic
+synthetic/35_purple.png,,Procedural generator,Project generated,background interference,purple,,Mostly purple,normal,medium,generated values,heldout,synthetic
+synthetic/36_grey.png,,Procedural generator,Project generated,background interference,grey,,Mostly grey,normal,medium,generated values,development,synthetic
+synthetic/37_white.png,,Procedural generator,Project generated,background interference,white,,Mostly white,normal,medium,generated values,development,synthetic
+synthetic/38_brown.png,,Procedural generator,Project generated,background interference,brown,,Mostly brown,normal,medium,generated values,development,synthetic
+synthetic/39_pink.png,,Procedural generator,Project generated,background interference,pink,,Mostly pink,normal,medium,generated values,heldout,synthetic
