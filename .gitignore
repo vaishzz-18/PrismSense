@@ -17,9 +17,5 @@ htmlcov/
 .DS_Store
 Thumbs.db
 submission/
-# Legacy local deliverables, kept outside the public repository
-docs/final_report.*
-docs/technical_report.md
-results/report-preview.png
 
 /results/demo.csv
