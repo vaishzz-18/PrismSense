@@ -81,9 +81,17 @@ Open the local address printed in the terminal. Upload a single image or a batch
 
 For Streamlit Community Cloud, select repository `vaishzz-18/PrismSense`, branch `main` and entry point `app.py`. The platform supplies Streamlit and installs the core dependencies from requirements.txt. No secrets or inference API are required.
 
-Deployment URL: pending.
+Live demo: [PrismSense on Streamlit](https://prismsense.streamlit.app/).
 
-Application screenshots: pending genuine captures.
+### Application screenshots
+
+The screenshots show the deployed demo's responses, selected pixels and palette. The displayed timings are individual runs. These screenshots are demonstration material and are not candidate-captured evaluation photographs.
+
+![Green tree response and selected region](docs/screenshots/green-tree.png)
+
+![Red mug response and selected region](docs/screenshots/red-mug-response.png)
+
+![Red mug palette and colour share](docs/screenshots/red-mug-palette.png)
 
 ## Efficiency and results
 
